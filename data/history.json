@@ -10208,7 +10208,30 @@
           "sl": 0.8254697549549459,
           "tp1": 0.9098505960360433,
           "tp2": 0.928601894054065,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.874354,
+          "result_at": "2026-11-29T04:22:29+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "session": "SCAN",
+      "key": "20261129042230:pendle:SELL",
+      "saved_at": "2026-11-29T04:22:30+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "pendle",
+          "symbol": "PENDLE",
+          "name": "Pendle",
+          "action": "SELL",
+          "entry": 1.14,
+          "sl": 1.1548072297272292,
+          "tp1": 1.1281542162182165,
+          "tp2": 1.1222313243273248,
+          "confidence": 69
         }
       ]
     }
