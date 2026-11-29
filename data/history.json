@@ -10231,15 +10231,38 @@
           "sl": 1.1548072297272292,
           "tp1": 1.1281542162182165,
           "tp2": 1.1222313243273248,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 1.15,
+          "result_at": "2026-11-29T09:27:57+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "session": "SCAN",
+      "key": "20261129092800:backpack:SELL",
+      "saved_at": "2026-11-29T09:28:00+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "backpack",
+          "symbol": "BP",
+          "name": "Backpack",
+          "action": "SELL",
+          "entry": 0.74071,
+          "sl": 0.7530823500959714,
+          "tp1": 0.7308121199232228,
+          "tp2": 0.7258631798848343,
           "confidence": 69
         }
       ]
     }
   ],
   "meta": {
-    "winrate_digest_sent": "2026-11-22",
-    "winrate_digest_at": "2026-11-22T08:35:26+07:00",
-    "daily_eval_sent": "2026-11-28",
-    "daily_eval_sent_at": "2026-11-28T11:40:34+07:00"
+    "winrate_digest_sent": "2026-11-29",
+    "winrate_digest_at": "2026-11-29T09:27:58+07:00",
+    "daily_eval_sent": "2026-11-29",
+    "daily_eval_sent_at": "2026-11-29T09:27:58+07:00"
   }
 }
