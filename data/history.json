@@ -10254,7 +10254,30 @@
           "sl": 0.7530823500959714,
           "tp1": 0.7308121199232228,
           "tp2": 0.7258631798848343,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.723755,
+          "result_at": "2026-11-29T17:53:31+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "session": "SCAN",
+      "key": "20261129175332:meteora:SELL",
+      "saved_at": "2026-11-29T17:53:32+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "meteora",
+          "symbol": "MET",
+          "name": "Meteora",
+          "action": "SELL",
+          "entry": 0.158698,
+          "sl": 0.16280824930945362,
+          "tp1": 0.15540980055243714,
+          "tp2": 0.15376570082865568,
+          "confidence": 76
         }
       ]
     }
