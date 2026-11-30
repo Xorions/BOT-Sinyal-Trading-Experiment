@@ -10283,6 +10283,26 @@
           "result_at": "2026-11-30T02:00:34+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "session": "SCAN",
+      "key": "20261201063139:dogwifcoin:BUY",
+      "saved_at": "2026-12-01T06:31:39+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "action": "BUY",
+          "entry": 0.140452,
+          "sl": 0.13822557615526856,
+          "tp1": 0.14267842384473142,
+          "tp2": 0.14379163576709714,
+          "confidence": 76
+        }
+      ]
     }
   ],
   "meta": {
