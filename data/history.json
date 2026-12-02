@@ -10323,6 +10323,29 @@
           "sl": 42.18728482073638,
           "tp1": 45.17271517926362,
           "tp2": 45.919072768895425,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 40.86,
+          "result_at": "2026-12-02T17:57:21+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "session": "SCAN",
+      "key": "20261202175723:world-liberty-financial:SELL",
+      "saved_at": "2026-12-02T17:57:23+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "world-liberty-financial",
+          "symbol": "WLFI",
+          "name": "World Liberty Financial",
+          "action": "SELL",
+          "entry": 0.01350544,
+          "sl": 0.014198501615471917,
+          "tp1": 0.012940196116767439,
+          "tp2": 0.012657574175151159,
           "confidence": 69
         }
       ]
@@ -10331,7 +10354,7 @@
   "meta": {
     "winrate_digest_sent": "2026-11-29",
     "winrate_digest_at": "2026-11-29T09:27:58+07:00",
-    "daily_eval_sent": "2026-12-01",
-    "daily_eval_sent_at": "2026-12-01T19:13:37+07:00"
+    "daily_eval_sent": "2026-12-02",
+    "daily_eval_sent_at": "2026-12-02T17:57:21+07:00"
   }
 }
