@@ -10369,6 +10369,29 @@
           "sl": 0.07155766833224185,
           "tp1": 0.06843346533420651,
           "tp2": 0.06773919800130977,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.06958,
+          "result_at": "2026-12-05T00:15:18+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "session": "SCAN",
+      "key": "20261205001519:official-trump:SELL",
+      "saved_at": "2026-12-05T00:15:19+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "SELL",
+          "entry": 0.784704,
+          "sl": 0.8028917446752062,
+          "tp1": 0.7665162553247937,
+          "tp2": 0.7574223829871907,
           "confidence": 69
         }
       ]
