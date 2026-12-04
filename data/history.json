@@ -10352,12 +10352,32 @@
           "result_at": "2026-12-03T20:11:34+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "session": "SCAN",
+      "key": "20261204151733:canton-network:SELL",
+      "saved_at": "2026-12-04T15:17:33+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "canton-network",
+          "symbol": "CC",
+          "name": "Canton",
+          "action": "SELL",
+          "entry": 0.069822,
+          "sl": 0.07155766833224185,
+          "tp1": 0.06843346533420651,
+          "tp2": 0.06773919800130977,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
     "winrate_digest_sent": "2026-11-29",
     "winrate_digest_at": "2026-11-29T09:27:58+07:00",
-    "daily_eval_sent": "2026-12-03",
-    "daily_eval_sent_at": "2026-12-03T20:11:34+07:00"
+    "daily_eval_sent": "2026-12-04",
+    "daily_eval_sent_at": "2026-12-04T15:17:32+07:00"
   }
 }
