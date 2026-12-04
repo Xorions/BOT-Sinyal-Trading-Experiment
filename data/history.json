@@ -10392,6 +10392,29 @@
           "sl": 0.8028917446752062,
           "tp1": 0.7665162553247937,
           "tp2": 0.7574223829871907,
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.687834,
+          "result_at": "2026-12-05T06:57:43+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "session": "SCAN",
+      "key": "20261205065744:plasma:SELL",
+      "saved_at": "2026-12-05T06:57:44+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "SELL",
+          "entry": 0.0300584,
+          "sl": 0.033570574761218476,
+          "tp1": 0.02724866019102522,
+          "tp2": 0.02584379028653783,
           "confidence": 69
         }
       ]
