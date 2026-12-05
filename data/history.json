@@ -10415,6 +10415,29 @@
           "sl": 0.033570574761218476,
           "tp1": 0.02724866019102522,
           "tp2": 0.02584379028653783,
+          "confidence": 69,
+          "result": "HIT TP1",
+          "result_price": 0.02913041,
+          "result_at": "2026-12-05T14:08:56+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "session": "SCAN",
+      "key": "20261205140858:starknet:BUY",
+      "saved_at": "2026-12-05T14:08:58+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "BUY",
+          "entry": 0.03927547,
+          "sl": 0.03719008801392226,
+          "tp1": 0.04136085198607774,
+          "tp2": 0.04240354297911661,
           "confidence": 69
         }
       ]
@@ -10423,7 +10446,7 @@
   "meta": {
     "winrate_digest_sent": "2026-11-29",
     "winrate_digest_at": "2026-11-29T09:27:58+07:00",
-    "daily_eval_sent": "2026-12-04",
-    "daily_eval_sent_at": "2026-12-04T15:17:32+07:00"
+    "daily_eval_sent": "2026-12-05",
+    "daily_eval_sent_at": "2026-12-05T14:08:56+07:00"
   }
 }
