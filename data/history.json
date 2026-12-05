@@ -10444,6 +10444,26 @@
           "result_at": "2026-12-05T23:21:58+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "session": "SCAN",
+      "key": "20261206054517:starknet:BUY",
+      "saved_at": "2026-12-06T05:45:17+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "BUY",
+          "entry": 0.058466,
+          "sl": 0.052904403048840365,
+          "tp1": 0.0629152775609277,
+          "tp2": 0.06513991634139156,
+          "confidence": 76
+        }
+      ]
     }
   ],
   "meta": {
