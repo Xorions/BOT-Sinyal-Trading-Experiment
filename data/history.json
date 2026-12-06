@@ -10484,6 +10484,29 @@
           "sl": 59.65979014141704,
           "tp1": 63.080209858582954,
           "tp2": 63.93531478787443,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 62.72,
+          "result_at": "2026-12-06T19:39:16+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "session": "SCAN",
+      "key": "20261206193917:optimism:BUY",
+      "saved_at": "2026-12-06T19:39:17+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "BUY",
+          "entry": 0.066532,
+          "sl": 0.06457930088497066,
+          "tp1": 0.06848469911502933,
+          "tp2": 0.06946104867254399,
           "confidence": 76
         }
       ]
