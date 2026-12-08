@@ -10559,6 +10559,26 @@
           "result_at": "2026-12-08T08:22:42+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "session": "SCAN",
+      "key": "20261208190935:rain:SELL",
+      "saved_at": "2026-12-08T19:09:35+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "rain",
+          "symbol": "RAIN",
+          "name": "Rain",
+          "action": "SELL",
+          "entry": 0.0018066,
+          "sl": 0.001896375571956917,
+          "tp1": 0.001716824428043083,
+          "tp2": 0.0016719366420646245,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
