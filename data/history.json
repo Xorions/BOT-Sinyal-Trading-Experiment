@@ -10582,12 +10582,32 @@
           "result_at": "2026-12-09T06:33:16+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "session": "SCAN",
+      "key": "20261209145759:official-trump:SELL",
+      "saved_at": "2026-12-09T14:57:59+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "SELL",
+          "entry": 0.729566,
+          "sl": 0.7409768222210897,
+          "tp1": 0.7181551777789104,
+          "tp2": 0.7124497666683655,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
     "winrate_digest_sent": "2026-12-06",
     "winrate_digest_at": "2026-12-06T10:33:08+07:00",
-    "daily_eval_sent": "2026-12-08",
-    "daily_eval_sent_at": "2026-12-08T08:22:42+07:00"
+    "daily_eval_sent": "2026-12-09",
+    "daily_eval_sent_at": "2026-12-09T14:57:57+07:00"
   }
 }
