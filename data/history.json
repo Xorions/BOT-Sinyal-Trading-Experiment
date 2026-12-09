@@ -10599,7 +10599,30 @@
           "sl": 0.7409768222210897,
           "tp1": 0.7181551777789104,
           "tp2": 0.7124497666683655,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.756059,
+          "result_at": "2026-12-10T06:18:03+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "session": "SCAN",
+      "key": "20261210061803:pons:BUY",
+      "saved_at": "2026-12-10T06:18:03+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "pons",
+          "symbol": "PONS",
+          "name": "Pons",
+          "action": "BUY",
+          "entry": 0.136493,
+          "sl": 0.13185206467228622,
+          "tp1": 0.1411339353277138,
+          "tp2": 0.14345440299157067,
+          "confidence": 76
         }
       ]
     }
