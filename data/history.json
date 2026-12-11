@@ -10628,12 +10628,32 @@
           "result_at": "2026-12-10T18:25:14+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "session": "SCAN",
+      "key": "20261211113610:algorand:BUY",
+      "saved_at": "2026-12-11T11:36:10+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "algorand",
+          "symbol": "ALGO",
+          "name": "Algorand",
+          "action": "BUY",
+          "entry": 0.100782,
+          "sl": 0.09798946949010454,
+          "tp1": 0.10357453050989546,
+          "tp2": 0.1049707957648432,
+          "confidence": 82
+        }
+      ]
     }
   ],
   "meta": {
     "winrate_digest_sent": "2026-12-06",
     "winrate_digest_at": "2026-12-06T10:33:08+07:00",
-    "daily_eval_sent": "2026-12-10",
-    "daily_eval_sent_at": "2026-12-10T18:25:14+07:00"
+    "daily_eval_sent": "2026-12-11",
+    "daily_eval_sent_at": "2026-12-11T11:36:06+07:00"
   }
 }
