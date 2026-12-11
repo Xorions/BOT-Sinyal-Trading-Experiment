@@ -10645,7 +10645,30 @@
           "sl": 0.09798946949010454,
           "tp1": 0.10357453050989546,
           "tp2": 0.1049707957648432,
-          "confidence": 82
+          "confidence": 82,
+          "result": "HIT TP2",
+          "result_price": 0.100619,
+          "result_at": "2026-12-12T04:27:20+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "session": "SCAN",
+      "key": "20261212042721:spacex-bstocks-tokenized-stock:BUY",
+      "saved_at": "2026-12-12T04:27:21+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "spacex-bstocks-tokenized-stock",
+          "symbol": "SPCXB",
+          "name": "SpaceX (bStocks Tokenized Stock)",
+          "action": "BUY",
+          "entry": 143.83,
+          "sl": 141.6003426561255,
+          "tp1": 146.05965734387453,
+          "tp2": 147.1744860158118,
+          "confidence": 69
         }
       ]
     }
