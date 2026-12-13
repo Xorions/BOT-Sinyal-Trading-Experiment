@@ -10691,7 +10691,30 @@
           "sl": 0.03752387681199041,
           "tp1": 0.03605016318800958,
           "tp2": 0.03568173478201438,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.0383083,
+          "result_at": "2026-12-14T00:41:50+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "session": "SCAN",
+      "key": "20261214004151:impossible-cloud-network-token:BUY",
+      "saved_at": "2026-12-14T00:41:51+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "impossible-cloud-network-token",
+          "symbol": "ICNT",
+          "name": "Impossible Cloud Network Token",
+          "action": "BUY",
+          "entry": 0.351999,
+          "sl": 0.33525167162878766,
+          "tp1": 0.36874632837121235,
+          "tp2": 0.3771199925568185,
+          "confidence": 76
         }
       ]
     }
