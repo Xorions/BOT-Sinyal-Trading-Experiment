@@ -10674,12 +10674,32 @@
           "result_at": "2026-12-12T18:23:41+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "session": "SCAN",
+      "key": "20261213100831:starknet:SELL",
+      "saved_at": "2026-12-13T10:08:31+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "SELL",
+          "entry": 0.03678702,
+          "sl": 0.03752387681199041,
+          "tp1": 0.03605016318800958,
+          "tp2": 0.03568173478201438,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
-    "winrate_digest_sent": "2026-12-06",
-    "winrate_digest_at": "2026-12-06T10:33:08+07:00",
-    "daily_eval_sent": "2026-12-12",
-    "daily_eval_sent_at": "2026-12-12T18:23:41+07:00"
+    "winrate_digest_sent": "2026-12-13",
+    "winrate_digest_at": "2026-12-13T10:08:29+07:00",
+    "daily_eval_sent": "2026-12-13",
+    "daily_eval_sent_at": "2026-12-13T10:08:29+07:00"
   }
 }
