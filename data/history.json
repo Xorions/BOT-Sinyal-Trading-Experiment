@@ -10715,9 +10715,9 @@
           "tp1": 0.36874632837121235,
           "tp2": 0.3771199925568185,
           "confidence": 76,
-          "result": "FLOATING",
-          "result_price": 0.0,
-          "result_at": "2026-12-14T14:12:20+07:00"
+          "result": "HIT TP2",
+          "result_price": 0.44969,
+          "result_at": "2026-12-15T10:41:28+07:00"
         }
       ]
     }
@@ -10725,7 +10725,7 @@
   "meta": {
     "winrate_digest_sent": "2026-12-13",
     "winrate_digest_at": "2026-12-13T10:08:29+07:00",
-    "daily_eval_sent": "2026-12-14",
-    "daily_eval_sent_at": "2026-12-14T14:12:20+07:00"
+    "daily_eval_sent": "2026-12-15",
+    "daily_eval_sent_at": "2026-12-15T10:41:28+07:00"
   }
 }
