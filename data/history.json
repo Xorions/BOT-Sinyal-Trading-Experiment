@@ -10720,6 +10720,26 @@
           "result_at": "2026-12-15T10:41:28+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "session": "SCAN",
+      "key": "20261216065154:pendle:SELL",
+      "saved_at": "2026-12-16T06:51:54+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "pendle",
+          "symbol": "PENDLE",
+          "name": "Pendle",
+          "action": "SELL",
+          "entry": 0.845322,
+          "sl": 0.864103263705307,
+          "tp1": 0.8302969890357544,
+          "tp2": 0.8227844835536318,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
