@@ -10829,6 +10829,29 @@
           "sl": 0.4848759308708522,
           "tp1": 0.5129722553033181,
           "tp2": 0.5192158829549773,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.521793,
+          "result_at": "2026-12-18T22:21:09+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "session": "SCAN",
+      "key": "20261218222110:pi-network:BUY",
+      "saved_at": "2026-12-18T22:21:10+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "pi-network",
+          "symbol": "PI",
+          "name": "Pi Network",
+          "action": "BUY",
+          "entry": 0.054104,
+          "sl": 0.05289901711701469,
+          "tp1": 0.05530898288298531,
+          "tp2": 0.05591147432447797,
           "confidence": 76
         }
       ]
