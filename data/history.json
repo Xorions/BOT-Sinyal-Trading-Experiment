@@ -10852,7 +10852,30 @@
           "sl": 0.05289901711701469,
           "tp1": 0.05530898288298531,
           "tp2": 0.05591147432447797,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP1",
+          "result_price": 0.052317,
+          "result_at": "2026-12-19T02:56:54+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "session": "SCAN",
+      "key": "20261219025654:worldcoin-wld:BUY",
+      "saved_at": "2026-12-19T02:56:54+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "BUY",
+          "entry": 0.233024,
+          "sl": 0.22789286950652551,
+          "tp1": 0.2381551304934745,
+          "tp2": 0.24072069574021174,
+          "confidence": 69
         }
       ]
     }
