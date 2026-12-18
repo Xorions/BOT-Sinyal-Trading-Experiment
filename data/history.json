@@ -10789,12 +10789,32 @@
           "result_at": "2026-12-17T21:53:30+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "session": "SCAN",
+      "key": "20261218091928:worldcoin-wld:BUY",
+      "saved_at": "2026-12-18T09:19:28+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "BUY",
+          "entry": 0.228509,
+          "sl": 0.22153488965758208,
+          "tp1": 0.2354831103424179,
+          "tp2": 0.23897016551362685,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
     "winrate_digest_sent": "2026-12-13",
     "winrate_digest_at": "2026-12-13T10:08:29+07:00",
-    "daily_eval_sent": "2026-12-17",
-    "daily_eval_sent_at": "2026-12-17T08:31:32+07:00"
+    "daily_eval_sent": "2026-12-18",
+    "daily_eval_sent_at": "2026-12-18T09:19:25+07:00"
   }
 }
