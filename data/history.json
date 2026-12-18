@@ -10875,6 +10875,29 @@
           "sl": 0.22789286950652551,
           "tp1": 0.2381551304934745,
           "tp2": 0.24072069574021174,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.234997,
+          "result_at": "2026-12-19T06:26:49+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "session": "SCAN",
+      "key": "20261219062650:fetch-ai:SELL",
+      "saved_at": "2026-12-19T06:26:50+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.086396,
+          "sl": 0.08785485602683889,
+          "tp1": 0.08493714397316111,
+          "tp2": 0.08420771595974166,
           "confidence": 69
         }
       ]
