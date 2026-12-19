@@ -10904,6 +10904,26 @@
           "result_at": "2026-12-19T09:29:56+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "session": "SCAN",
+      "key": "20261219152747:pieverse:SELL",
+      "saved_at": "2026-12-19T15:27:47+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "pieverse",
+          "symbol": "PIEVERSE",
+          "name": "Pieverse",
+          "action": "SELL",
+          "entry": 3.86,
+          "sl": 3.9768345162241463,
+          "tp1": 3.7431654837758535,
+          "tp2": 3.6847482256637805,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
