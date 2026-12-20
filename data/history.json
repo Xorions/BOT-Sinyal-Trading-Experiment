@@ -11042,6 +11042,26 @@
           "result_at": "2026-12-21T02:48:23+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "session": "SCAN",
+      "key": "20261221060537:near:SELL",
+      "saved_at": "2026-12-21T06:05:37+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "near",
+          "symbol": "NEAR",
+          "name": "NEAR Protocol",
+          "action": "SELL",
+          "entry": 2.29,
+          "sl": 2.323350652164258,
+          "tp1": 2.256649347835742,
+          "tp2": 2.239974021753613,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
