@@ -10967,6 +10967,29 @@
           "sl": 0.15078138132597696,
           "tp1": 0.15362461867402305,
           "tp2": 0.15433542801103456,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.151678,
+          "result_at": "2026-12-20T11:59:30+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "session": "SCAN",
+      "key": "20261220115931:dgrid-ai:SELL",
+      "saved_at": "2026-12-20T11:59:31+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "dgrid-ai",
+          "symbol": "DGAI",
+          "name": "DGrid AI",
+          "action": "SELL",
+          "entry": 0.715235,
+          "sl": 0.7294036877993806,
+          "tp1": 0.7039000497604955,
+          "tp2": 0.6982325746407433,
           "confidence": 76
         }
       ]
