@@ -11013,7 +11013,30 @@
           "sl": 0.08935275089026408,
           "tp1": 0.10050779928778873,
           "tp2": 0.1029866989316831,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.116026,
+          "result_at": "2026-12-20T22:52:24+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "session": "SCAN",
+      "key": "20261220225225:kite-2:SELL",
+      "saved_at": "2026-12-20T22:52:25+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "kite-2",
+          "symbol": "KITE",
+          "name": "Kite",
+          "action": "SELL",
+          "entry": 0.062966,
+          "sl": 0.06451248526052128,
+          "tp1": 0.06171871594997282,
+          "tp2": 0.061095073924959234,
+          "confidence": 69
         }
       ]
     }
