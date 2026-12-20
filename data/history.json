@@ -10944,15 +10944,38 @@
           "sl": 2.5850796512405334,
           "tp1": 2.654920348759467,
           "tp2": 2.6723805231392,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 2.61,
+          "result_at": "2026-12-20T07:06:00+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "session": "SCAN",
+      "key": "20261220070602:collector-crypt:BUY",
+      "saved_at": "2026-12-20T07:06:02+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "collector-crypt",
+          "symbol": "CARDS",
+          "name": "Collector Crypt",
+          "action": "BUY",
+          "entry": 0.152203,
+          "sl": 0.15078138132597696,
+          "tp1": 0.15362461867402305,
+          "tp2": 0.15433542801103456,
           "confidence": 76
         }
       ]
     }
   ],
   "meta": {
-    "winrate_digest_sent": "2026-12-13",
-    "winrate_digest_at": "2026-12-13T10:08:29+07:00",
-    "daily_eval_sent": "2026-12-19",
-    "daily_eval_sent_at": "2026-12-19T09:29:56+07:00"
+    "winrate_digest_sent": "2026-12-20",
+    "winrate_digest_at": "2026-12-20T07:06:01+07:00",
+    "daily_eval_sent": "2026-12-20",
+    "daily_eval_sent_at": "2026-12-20T07:06:01+07:00"
   }
 }
