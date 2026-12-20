@@ -10990,6 +10990,29 @@
           "sl": 0.7294036877993806,
           "tp1": 0.7039000497604955,
           "tp2": 0.6982325746407433,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.728447,
+          "result_at": "2026-12-20T17:43:09+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "session": "SCAN",
+      "key": "20261220174310:skyai:BUY",
+      "saved_at": "2026-12-20T17:43:10+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "skyai",
+          "symbol": "SKYAI",
+          "name": "SkyAI",
+          "action": "BUY",
+          "entry": 0.09555,
+          "sl": 0.08935275089026408,
+          "tp1": 0.10050779928778873,
+          "tp2": 0.1029866989316831,
           "confidence": 76
         }
       ]
