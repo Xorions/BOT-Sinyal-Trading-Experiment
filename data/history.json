@@ -11105,7 +11105,30 @@
           "sl": 0.06186771137766479,
           "tp1": 0.05988228862233521,
           "tp2": 0.05938593293350282,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.058526,
+          "result_at": "2026-12-22T01:39:20+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "session": "SCAN",
+      "key": "20261222013921:pearl-2:SELL",
+      "saved_at": "2026-12-22T01:39:21+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "pearl-2",
+          "symbol": "PEARL",
+          "name": "Pearl",
+          "action": "SELL",
+          "entry": 1.42,
+          "sl": 1.442242989579002,
+          "tp1": 1.3977570104209978,
+          "tp2": 1.386635515631497,
+          "confidence": 69
         }
       ]
     }
