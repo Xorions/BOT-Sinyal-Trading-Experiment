@@ -11128,7 +11128,10 @@
           "sl": 1.442242989579002,
           "tp1": 1.3977570104209978,
           "tp2": 1.386635515631497,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 1.41,
+          "result_at": "2026-12-22T08:01:07+07:00"
         }
       ]
     }
@@ -11136,7 +11139,7 @@
   "meta": {
     "winrate_digest_sent": "2026-12-20",
     "winrate_digest_at": "2026-12-20T07:06:01+07:00",
-    "daily_eval_sent": "2026-12-21",
-    "daily_eval_sent_at": "2026-12-21T09:04:42+07:00"
+    "daily_eval_sent": "2026-12-22",
+    "daily_eval_sent_at": "2026-12-22T08:01:07+07:00"
   }
 }
