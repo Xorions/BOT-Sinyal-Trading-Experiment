@@ -11134,6 +11134,26 @@
           "result_at": "2026-12-22T08:01:07+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "session": "SCAN",
+      "key": "20261222221847:skyai:BUY",
+      "saved_at": "2026-12-22T22:18:47+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "skyai",
+          "symbol": "SKYAI",
+          "name": "SkyAI",
+          "action": "BUY",
+          "entry": 0.112669,
+          "sl": 0.10178558925275931,
+          "tp1": 0.1235524107472407,
+          "tp2": 0.12899411612086104,
+          "confidence": 76
+        }
+      ]
     }
   ],
   "meta": {
