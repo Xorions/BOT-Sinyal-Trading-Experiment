@@ -11197,7 +11197,30 @@
           "sl": 0.30765965799755435,
           "tp1": 0.31866834200244565,
           "tp2": 0.3214205130036685,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.333334,
+          "result_at": "2026-12-24T21:50:45+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "session": "SCAN",
+      "key": "20261224215046:nvidia-bstocks:BUY",
+      "saved_at": "2026-12-24T21:50:46+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "nvidia-bstocks",
+          "symbol": "NVDAB",
+          "name": "NVIDIA (bStocks Tokenized Stock)",
+          "action": "BUY",
+          "entry": 143.09,
+          "sl": 141.68664777822295,
+          "tp1": 144.49335222177706,
+          "tp2": 145.19502833266557,
+          "confidence": 82
         }
       ]
     }
