@@ -11180,6 +11180,26 @@
           "result_at": "2026-12-23T14:16:58+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "session": "SCAN",
+      "key": "20261224140341:virtual-protocol:BUY",
+      "saved_at": "2026-12-24T14:03:41+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "virtual-protocol",
+          "symbol": "VIRTUAL",
+          "name": "Virtuals Protocol",
+          "action": "BUY",
+          "entry": 0.313164,
+          "sl": 0.30765965799755435,
+          "tp1": 0.31866834200244565,
+          "tp2": 0.3214205130036685,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
