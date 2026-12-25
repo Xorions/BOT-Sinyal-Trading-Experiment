@@ -11243,6 +11243,29 @@
           "sl": 0.00315774471934292,
           "tp1": 0.003317360224525664,
           "tp2": 0.0033528303367884953,
+          "confidence": 76,
+          "result": "HIT SL",
+          "result_price": 0.0031073,
+          "result_at": "2026-12-25T13:59:56+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "session": "SCAN",
+      "key": "20261225135958:basic-attention-token:BUY",
+      "saved_at": "2026-12-25T13:59:58+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "basic-attention-token",
+          "symbol": "BAT",
+          "name": "Basic Attention",
+          "action": "BUY",
+          "entry": 0.067104,
+          "sl": 0.06554658901549763,
+          "tp1": 0.06866141098450236,
+          "tp2": 0.06944011647675354,
           "confidence": 76
         }
       ]
