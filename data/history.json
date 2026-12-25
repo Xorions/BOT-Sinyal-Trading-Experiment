@@ -11289,7 +11289,30 @@
           "sl": 0.08121938618055118,
           "tp1": 0.09907986012137748,
           "tp2": 0.10309679018206623,
-          "confidence": 76
+          "confidence": 76,
+          "result": "FLOATING",
+          "result_price": 0.0,
+          "result_at": "2026-12-26T03:10:36+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "session": "SCAN",
+      "key": "20261226031040:monero:BUY",
+      "saved_at": "2026-12-26T03:10:40+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "monero",
+          "symbol": "XMR",
+          "name": "Monero",
+          "action": "BUY",
+          "entry": 405.26,
+          "sl": 398.5501763654538,
+          "tp1": 411.9698236345462,
+          "tp2": 415.32473545181927,
+          "confidence": 69
         }
       ]
     }
