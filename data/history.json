@@ -11226,12 +11226,32 @@
           "result_at": "2026-12-25T03:28:28+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "session": "SCAN",
+      "key": "20261225073640:pump-fun:BUY",
+      "saved_at": "2026-12-25T07:36:40+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00324642,
+          "sl": 0.00315774471934292,
+          "tp1": 0.003317360224525664,
+          "tp2": 0.0033528303367884953,
+          "confidence": 76
+        }
+      ]
     }
   ],
   "meta": {
     "winrate_digest_sent": "2026-12-20",
     "winrate_digest_at": "2026-12-20T07:06:01+07:00",
-    "daily_eval_sent": "2026-12-24",
-    "daily_eval_sent_at": "2026-12-24T07:53:24+07:00"
+    "daily_eval_sent": "2026-12-25",
+    "daily_eval_sent_at": "2026-12-25T07:36:39+07:00"
   }
 }
