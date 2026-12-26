@@ -11290,9 +11290,9 @@
           "tp1": 0.09907986012137748,
           "tp2": 0.10309679018206623,
           "confidence": 76,
-          "result": "FLOATING",
-          "result_price": 0.0,
-          "result_at": "2026-12-26T03:10:36+07:00"
+          "result": "HIT SL",
+          "result_price": 0.091068,
+          "result_at": "2026-12-26T12:38:23+07:00"
         }
       ]
     },
@@ -11318,12 +11318,32 @@
           "result_at": "2026-12-26T06:59:26+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "session": "SCAN",
+      "key": "20261226123826:skyai:BUY",
+      "saved_at": "2026-12-26T12:38:26+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "skyai",
+          "symbol": "SKYAI",
+          "name": "SkyAI",
+          "action": "BUY",
+          "entry": 0.091068,
+          "sl": 0.08470988200481058,
+          "tp1": 0.09615449439615154,
+          "tp2": 0.0986977415942273,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
     "winrate_digest_sent": "2026-12-20",
     "winrate_digest_at": "2026-12-20T07:06:01+07:00",
-    "daily_eval_sent": "2026-12-25",
-    "daily_eval_sent_at": "2026-12-25T07:36:39+07:00"
+    "daily_eval_sent": "2026-12-26",
+    "daily_eval_sent_at": "2026-12-26T12:38:23+07:00"
   }
 }
