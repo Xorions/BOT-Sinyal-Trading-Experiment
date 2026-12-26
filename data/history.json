@@ -11364,6 +11364,26 @@
           "result_at": "2026-12-27T00:31:20+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "session": "SCAN",
+      "key": "20261227040537:basic-attention-token:SELL",
+      "saved_at": "2026-12-27T04:05:37+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "basic-attention-token",
+          "symbol": "BAT",
+          "name": "Basic Attention",
+          "action": "SELL",
+          "entry": 0.067307,
+          "sl": 0.06834760685451881,
+          "tp1": 0.0662663931454812,
+          "tp2": 0.0657460897182218,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
