@@ -11381,15 +11381,38 @@
           "sl": 0.06834760685451881,
           "tp1": 0.0662663931454812,
           "tp2": 0.0657460897182218,
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 0.066724,
+          "result_at": "2026-12-27T07:48:04+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "session": "SCAN",
+      "key": "20261227074806:layerzero:SELL",
+      "saved_at": "2026-12-27T07:48:06+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "layerzero",
+          "symbol": "ZRO",
+          "name": "LayerZero",
+          "action": "SELL",
+          "entry": 0.617134,
+          "sl": 0.623606383064264,
+          "tp1": 0.610661616935736,
+          "tp2": 0.6074254254036039,
           "confidence": 69
         }
       ]
     }
   ],
   "meta": {
-    "winrate_digest_sent": "2026-12-20",
-    "winrate_digest_at": "2026-12-20T07:06:01+07:00",
-    "daily_eval_sent": "2026-12-26",
-    "daily_eval_sent_at": "2026-12-26T12:38:23+07:00"
+    "winrate_digest_sent": "2026-12-27",
+    "winrate_digest_at": "2026-12-27T07:48:04+07:00",
+    "daily_eval_sent": "2026-12-27",
+    "daily_eval_sent_at": "2026-12-27T07:48:04+07:00"
   }
 }
