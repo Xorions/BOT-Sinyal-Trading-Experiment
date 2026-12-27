@@ -11456,6 +11456,26 @@
           "result_at": "2026-12-28T01:56:34+07:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "session": "SCAN",
+      "key": "20261228054757:memecore:SELL",
+      "saved_at": "2026-12-28T05:47:57+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "memecore",
+          "symbol": "M",
+          "name": "MemeCore",
+          "action": "SELL",
+          "entry": 0.479371,
+          "sl": 0.48575515689406185,
+          "tp1": 0.47298684310593814,
+          "tp2": 0.4697947646589072,
+          "confidence": 76
+        }
+      ]
     }
   ],
   "meta": {
