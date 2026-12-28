@@ -11473,6 +11473,29 @@
           "sl": 0.48575515689406185,
           "tp1": 0.47298684310593814,
           "tp2": 0.4697947646589072,
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 0.47108,
+          "result_at": "2026-12-28T09:41:03+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "session": "SCAN",
+      "key": "20261228094106:falcon-finance-ff:SELL",
+      "saved_at": "2026-12-28T09:41:06+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "falcon-finance-ff",
+          "symbol": "FF",
+          "name": "Falcon Finance",
+          "action": "SELL",
+          "entry": 0.03488517,
+          "sl": 0.03577920086133089,
+          "tp1": 0.034169945310935285,
+          "tp2": 0.03381233296640293,
           "confidence": 76
         }
       ]
@@ -11481,7 +11504,7 @@
   "meta": {
     "winrate_digest_sent": "2026-12-27",
     "winrate_digest_at": "2026-12-27T07:48:04+07:00",
-    "daily_eval_sent": "2026-12-27",
-    "daily_eval_sent_at": "2026-12-27T07:48:04+07:00"
+    "daily_eval_sent": "2026-12-28",
+    "daily_eval_sent_at": "2026-12-28T09:41:03+07:00"
   }
 }
