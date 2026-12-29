@@ -11542,7 +11542,30 @@
           "sl": 0.002665272391538922,
           "tp1": 0.0027596276084610777,
           "tp2": 0.0027832164126916164,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2",
+          "result_price": 0.00269102,
+          "result_at": "2026-12-29T10:35:36+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "session": "SCAN",
+      "key": "20261229103538:uniswap:BUY",
+      "saved_at": "2026-12-29T10:35:38+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "BUY",
+          "entry": 4.75,
+          "sl": 4.671494351474964,
+          "tp1": 4.828505648525036,
+          "tp2": 4.867758472787553,
+          "confidence": 76
         }
       ]
     }
@@ -11550,7 +11573,7 @@
   "meta": {
     "winrate_digest_sent": "2026-12-27",
     "winrate_digest_at": "2026-12-27T07:48:04+07:00",
-    "daily_eval_sent": "2026-12-28",
-    "daily_eval_sent_at": "2026-12-28T09:41:03+07:00"
+    "daily_eval_sent": "2026-12-29",
+    "daily_eval_sent_at": "2026-12-29T10:35:36+07:00"
   }
 }
