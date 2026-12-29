@@ -11565,7 +11565,30 @@
           "sl": 4.671494351474964,
           "tp1": 4.828505648525036,
           "tp2": 4.867758472787553,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP1",
+          "result_price": 4.66,
+          "result_at": "2026-12-29T18:42:14+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "session": "SCAN",
+      "key": "20261229184215:magma-finance:BUY",
+      "saved_at": "2026-12-29T18:42:15+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "magma-finance",
+          "symbol": "MAGMA",
+          "name": "Magma Finance",
+          "action": "BUY",
+          "entry": 1.49,
+          "sl": 1.2992580692312368,
+          "tp1": 1.6425935446150106,
+          "tp2": 1.7188903169225158,
+          "confidence": 82
         }
       ]
     }
