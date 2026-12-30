@@ -11611,7 +11611,30 @@
           "sl": 4.746974839774068,
           "tp1": 4.873025160225931,
           "tp2": 4.904537740338897,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT SL",
+          "result_price": 4.83,
+          "result_at": "2026-12-31T04:35:20+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "session": "SCAN",
+      "key": "20261231043521:uniswap:BUY",
+      "saved_at": "2026-12-31T04:35:21+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "BUY",
+          "entry": 4.83,
+          "sl": 4.753295968185086,
+          "tp1": 4.906704031814914,
+          "tp2": 4.945056047722371,
+          "confidence": 76
         }
       ]
     }
