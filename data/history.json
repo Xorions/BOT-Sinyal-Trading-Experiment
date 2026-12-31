@@ -11663,6 +11663,26 @@
           "result_at": "2026-12-31T16:11:56+07:00"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "session": "SCAN",
+      "key": "20270101001442:useless-3:SELL",
+      "saved_at": "2027-01-01T00:14:42+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "useless-3",
+          "symbol": "USELESS",
+          "name": "Useless Coin",
+          "action": "SELL",
+          "entry": 0.102101,
+          "sl": 0.10648553828806084,
+          "tp1": 0.09771646171193915,
+          "tp2": 0.09552419256790873,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
