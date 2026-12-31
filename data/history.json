@@ -11634,7 +11634,30 @@
           "sl": 4.753295968185086,
           "tp1": 4.906704031814914,
           "tp2": 4.945056047722371,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP2",
+          "result_price": 4.99,
+          "result_at": "2026-12-31T08:58:15+07:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "session": "SCAN",
+      "key": "20261231085817:pendle:BUY",
+      "saved_at": "2026-12-31T08:58:17+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "pendle",
+          "symbol": "PENDLE",
+          "name": "Pendle",
+          "action": "BUY",
+          "entry": 1.013,
+          "sl": 0.9913915618952045,
+          "tp1": 1.0302867504838362,
+          "tp2": 1.0389301257257544,
+          "confidence": 69
         }
       ]
     }
@@ -11642,7 +11665,7 @@
   "meta": {
     "winrate_digest_sent": "2026-12-27",
     "winrate_digest_at": "2026-12-27T07:48:04+07:00",
-    "daily_eval_sent": "2026-12-30",
-    "daily_eval_sent_at": "2026-12-30T07:41:36+07:00"
+    "daily_eval_sent": "2026-12-31",
+    "daily_eval_sent_at": "2026-12-31T08:58:15+07:00"
   }
 }
