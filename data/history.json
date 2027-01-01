@@ -11709,6 +11709,26 @@
           "result_at": "2027-01-01T18:39:35+07:00"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "session": "SCAN",
+      "key": "20270102020341:pieverse:BUY",
+      "saved_at": "2027-01-02T02:03:41+07:00",
+      "evaluated_at": null,
+      "signals": [
+        {
+          "coin_id": "pieverse",
+          "symbol": "PIEVERSE",
+          "name": "Pieverse",
+          "action": "BUY",
+          "entry": 4.44,
+          "sl": 4.336861149115956,
+          "tp1": 4.543138850884045,
+          "tp2": 4.594708276326067,
+          "confidence": 69
+        }
+      ]
     }
   ],
   "meta": {
